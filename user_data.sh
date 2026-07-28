@@ -340,15 +340,15 @@ fi
 
 # Create systemd service file
 echo "$(date +"%Y-%m-%dT%H:%M:%S %Z") Creating systemd service file..."
-sudo tee /etc/systemd/system/minecraft.service > /dev/null <<EOF
+sudo tee /etc/systemd/system/deceasedcraft.service > /dev/null <<EOF
 [Unit]
-Description=Minecraft Server
+Description=DeceasedCraft Server
 After=network.target
 
 [Service]
 User=minecraft
-WorkingDirectory=$MOUNT_POINT/minecraft/server
-ExecStart=/usr/bin/java -Djava.net.preferIPv4Stack=true -Xms4G -Xmx6G -jar $JAR_FILE nogui
+WorkingDirectory=$MOUNT_POINT/minecraft/deceasedCraft
+ExecStart=/usr/bin/java -Djava.net.preferIPv4Stack=true -Xms4G -Xmx6G -jar server.jar nogui
 Restart=on-failure
 StandardOutput=journal
 StandardError=journal

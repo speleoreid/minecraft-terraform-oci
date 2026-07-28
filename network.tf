@@ -70,10 +70,10 @@ resource "oci_core_security_list" "family_security_list" {
     content {
       protocol    = "6"
       source      = ingress_security_rules.value
-      description = "Allow Minecraft (25565/tcp)"
+      description = "Allow Minecraft (25565 and 25566/tcp)"
 
       tcp_options {
-        max = "25565"
+        max = "25566"
         min = "25565"
       }
     }
