@@ -38,13 +38,13 @@ variable "instance_shape" {
 variable "instance_ocpus" {
   type        = number
   description = "Number of OCPUs for the instance"
-  default     = 4
+  default     = 2
 }
 
 variable "instance_shape_config_memory_in_gbs" {
   type        = number
   description = "Amount of memory in GB for the instance"
-  default     = 24
+  default     = 12
 }
 
 variable "boot_volume_size_in_gbs" {
